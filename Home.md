@@ -1,4 +1,4 @@
-Welcome to the QlikView wiki!
+# Welcome to the QlikView wiki!
 
 ## Requirements
 * QlikView desktop edition.
